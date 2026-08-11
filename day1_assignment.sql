@@ -11,15 +11,15 @@ create table user(user_id int,user_name varchar(30),user_gender char(10),user_ph
 
 alter table students modify stu_phno varchar(20);
 
--- insert atleast 5 records into students
+-- 3.insert atleast 5 records into students
 insert into students values(1,'Alex','CSE',9010785643,'alex@gmail.com');
 insert into students values(2,'Bobby','AI',9056487510,'bobby@gmail.com');
 insert into students values(3,'Charlie','ECE',9125465378,'charlie@gmail.com');
 insert into students values(4,'Rocky','MECH',9589634187,'rocky@gmail.com');
 insert into students values(5,'Zadane','IT',9475961230,'zadane@gmail.com');
 
--- run select * from students and view the data
+-- 4.run select * from students and view the data
 select * from students;
 
--- drop the schoolDB
+-- 5.drop the schoolDB
 drop database schoolDB;
